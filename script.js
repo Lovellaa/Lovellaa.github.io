@@ -1,7 +1,7 @@
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const BG_TOP = [11, 15, 20];
-const BG_BOTTOM = [30, 41, 51];
+const BG_BOTTOM = [56, 78, 99];
 
 function lerp(a, b, t) {
   return Math.round(a + (b - a) * t);
