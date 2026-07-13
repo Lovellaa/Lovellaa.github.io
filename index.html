@@ -24,11 +24,15 @@
 <section class="hero" style="background-image: url('assets/background.jpg');">
   <div class="hero-overlay"></div>
   <div class="container hero-content">
-    <img class="avatar" src="assets/profile.jpg" alt="Gabriel Alexander Christie">
-    <p class="eyebrow">Hi, I'm</p>
-    <h1>Gabriel Alexander Christie</h1>
-    <p class="tagline">IT Security Officer &amp; AI Engineer @ Indomobil Group</p>
-    <p class="location">📍 Jawa Barat, Indonesia</p>
+    <div class="hero-row">
+      <img class="avatar" src="assets/profile.jpg" alt="Gabriel Alexander Christie">
+      <div class="hero-intro">
+        <p class="eyebrow">Hi, I'm</p>
+        <h1>Gabriel Alexander Christie</h1>
+        <p class="tagline">IT Security Officer &amp; AI Engineer @ Indomobil Group</p>
+        <p class="location">📍 Jawa Barat, Indonesia</p>
+      </div>
+    </div>
     <div class="hero-links">
       <a class="btn" href="#projects">See my work</a>
       <a class="btn btn-outline" href="mailto:gabriel.alex.christie@gmail.com">Contact me</a>
@@ -76,8 +80,8 @@
     <div class="project-grid">
 
       <article class="card">
-        <h3>ELMA v2.5</h3>
-        <p class="card-sub">RAG Service Assistant — Indomobil / Nissan · Production</p>
+        <h3>ELMA <span class="version-badge">v2.5 → v3.0</span></h3>
+        <p class="card-sub">RAG Service Assistant — Indomobil / Nissan</p>
         <p>
           Retrieval-augmented "Senior Automotive Technical Expert" chatbot answering questions on
           repair manuals, part lists, labor rates, promos and work orders — deployed at
@@ -85,22 +89,14 @@
           LangChain's EnsembleRetriever, backed by Azure OpenAI, Ollama embeddings, and MySQL for
           structured data.
         </p>
-        <div class="tags">
-          <span>FastAPI + Flask</span><span>Azure OpenAI</span><span>Redis</span><span>LangChain</span><span>MySQL</span>
-        </div>
-      </article>
-
-      <article class="card">
-        <h3>ELMA v3.0</h3>
-        <p class="card-sub">RAG Service Assistant — Indomobil / Nissan · Agentic rebuild</p>
         <p>
-          Fully agentic rebuild of the same automotive service-advisor assistant. A classify → route
-          → plan → execute → synthesize → verify pipeline with auto-escalation across
-          flash/basic/pro/deep tiers, hybrid BM25 + embedding retrieval fused via RRF, and Cohere
-          reranking over ~9,000 chunked technical manual documents.
+          <strong>v2.5</strong> is the production build; <strong>v3.0</strong> is the fully agentic
+          rebuild — a classify → route → plan → execute → synthesize → verify pipeline with
+          auto-escalation across flash/basic/pro/deep tiers, BM25 + embedding retrieval fused via RRF,
+          and Cohere reranking over ~9,000 chunked technical manual documents.
         </p>
         <div class="tags">
-          <span>FastAPI</span><span>RAG</span><span>BM25 + RRF</span><span>Cohere Rerank</span>
+          <span>FastAPI + Flask</span><span>Azure OpenAI</span><span>Redis</span><span>LangChain</span><span>BM25 + RRF</span><span>Cohere Rerank</span><span>MySQL</span>
         </div>
       </article>
 
