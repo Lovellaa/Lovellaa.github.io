@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gabriel Alexander Christie — IT Security & AI Engineer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <span class="logo">Gabe.</span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">Hi, I'm</p>
+    <h1>Gabriel Alexander Christie</h1>
+    <p class="tagline">IT Security Officer &amp; AI Engineer @ Indomobil Group</p>
+    <p class="location">📍 Jawa Barat, Indonesia</p>
+    <div class="hero-links">
+      <a class="btn" href="#projects">See my work</a>
+      <a class="btn btn-outline" href="mailto:gabrielac1204@gmail.com">Contact me</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>About</h2>
+    <p>
+      My name is Gabriel Alexander Christie — I go by Gabe. I work at the intersection of
+      cybersecurity and applied AI: securing systems by day, building retrieval-augmented and
+      agentic AI systems the rest of the time. My hobby is observing and organizing data, and
+      digging through the internet for whatever information is out there.
+    </p>
+    <div class="skills">
+      <span class="pill">PyTorch</span>
+      <span class="pill">LangChain</span>
+      <span class="pill">Azure AI Foundry</span>
+      <span class="pill">Azure OpenAI</span>
+      <span class="pill">FastAPI / Flask</span>
+      <span class="pill">RAG Pipelines</span>
+      <span class="pill">Redis / RediSearch</span>
+      <span class="pill">MySQL / SQLAlchemy</span>
+      <span class="pill">Network &amp; IT Security</span>
+      <span class="pill">C</span>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section alt">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="project-grid">
+
+      <article class="card">
+        <h3>ELMA v3.0</h3>
+        <p class="card-sub">Agentic RAG Service Assistant — Indomobil / Nissan</p>
+        <p>
+          Fully agentic rebuild of Indomobil's automotive service-advisor assistant, deployed at
+          elma.indomobil.co.id. A classify → route → plan → execute → synthesize → verify pipeline
+          with auto-escalation across flash/basic/pro/deep tiers, hybrid BM25 + embedding retrieval
+          fused via RRF, and Cohere reranking over ~9,000 chunked technical manual documents.
+        </p>
+        <div class="tags">
+          <span>FastAPI</span><span>RAG</span><span>BM25 + RRF</span><span>Cohere Rerank</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>ELMA v2.5</h3>
+        <p class="card-sub">Production RAG Chatbot Backend — Indomobil / Nissan</p>
+        <p>
+          Retrieval-augmented "Senior Automotive Technical Expert" chatbot answering questions on
+          repair manuals, part lists, labor rates, promos and work orders. Hybrid retrieval over
+          Redis (RediSearch + vector store) and BM25 via LangChain's EnsembleRetriever, backed by
+          Azure OpenAI, Ollama embeddings, and MySQL for structured data.
+        </p>
+        <div class="tags">
+          <span>FastAPI + Flask</span><span>Azure OpenAI</span><span>Redis</span><span>LangChain</span><span>MySQL</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>IONA (AIONA)</h3>
+        <p class="card-sub">AI Sales Assistant — AION Indonesia (EV brand)</p>
+        <p>
+          Embeddable AI sales-assistant chat widget for aionindonesia.com. Helps customers explore
+          EV models, compare specs and pricing, find dealers/charging stations, plan EV routes, and
+          register sales leads into a dealer management system — fronted by a Blender-built 3D
+          talking avatar with lip-synced voice.
+        </p>
+        <div class="tags">
+          <span>Flask</span><span>Azure OpenAI</span><span>Azure Speech</span><span>Redis</span><span>WordPress</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Run-Shortcut — Remote JIT Approval</h3>
+        <p class="card-sub">Just-in-Time Privilege Elevation Agent + Approval Backend</p>
+        <p>
+          A C-based client agent paired with a PHP backend that mediates just-in-time admin
+          credential requests: telemetry intake, rule-based auto-approval heuristics (with a hard
+          block on admin-named targets and a "once denied, stays pending" rule), and a live admin
+          dashboard for manual review.
+        </p>
+        <div class="tags">
+          <span>C</span><span>PHP</span><span>Security / PAM</span><span>MySQL</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section">
+  <div class="container">
+    <h2>Experience</h2>
+    <ul class="timeline">
+      <li>
+        <div class="tl-date">Jul 2026 — Present</div>
+        <div class="tl-body">
+          <h3>Artificial Intelligence Engineer</h3>
+          <p>Indomobil Group · Jakarta Raya, Indonesia</p>
+        </div>
+      </li>
+      <li>
+        <div class="tl-date">Mar 2025 — Present</div>
+        <div class="tl-body">
+          <h3>Information Technology Security Officer</h3>
+          <p>Indomobil Group · Jakarta Raya, Indonesia</p>
+        </div>
+      </li>
+      <li>
+        <div class="tl-date">Mar 2024 — Feb 2025</div>
+        <div class="tl-body">
+          <h3>Information Technology Security Engineer</h3>
+          <p>Indomobil Group · Jakarta Raya, Indonesia</p>
+        </div>
+      </li>
+      <li>
+        <div class="tl-date">Feb 2023 — Feb 2024</div>
+        <div class="tl-body">
+          <h3>Network Security Engineer</h3>
+          <p>Indomobil Group · Jakarta Raya, Indonesia</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="cv" class="section alt">
+  <div class="container">
+    <h2>CV</h2>
+
+    <div class="cv-block">
+      <h3>Education</h3>
+      <div class="cv-item">
+        <div class="cv-item-head">
+          <strong>BINUS University</strong>
+          <span>Sep 2020 — Nov 2024</span>
+        </div>
+        <p>Bachelor's Degree, Computer Science — Cyber Security</p>
+      </div>
+      <div class="cv-item">
+        <div class="cv-item-head">
+          <strong>SMA Fons Vitae 1 Marsudirini Jakarta</strong>
+          <span>2017 — 2020</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="cv-block">
+      <h3>Top Skills</h3>
+      <div class="skills">
+        <span class="pill">PyTorch</span>
+        <span class="pill">LangChain</span>
+        <span class="pill">Azure AI Foundry</span>
+      </div>
+    </div>
+
+    <div class="cv-block">
+      <a class="btn" href="https://www.linkedin.com/in/gabrielalexander-christie-b0307415a" target="_blank" rel="noopener">View full profile on LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <p><a href="mailto:gabrielac1204@gmail.com">gabrielac1204@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/gabrielalexander-christie-b0307415a" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p class="copyright">&copy; <span id="year"></span> Gabriel Alexander Christie</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
