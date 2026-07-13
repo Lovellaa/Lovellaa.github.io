@@ -21,15 +21,17 @@
   </div>
 </header>
 
-<section class="hero">
-  <div class="container">
+<section class="hero" style="background-image: url('assets/background.jpg');">
+  <div class="hero-overlay"></div>
+  <div class="container hero-content">
+    <img class="avatar" src="assets/profile.jpg" alt="Gabriel Alexander Christie">
     <p class="eyebrow">Hi, I'm</p>
     <h1>Gabriel Alexander Christie</h1>
     <p class="tagline">IT Security Officer &amp; AI Engineer @ Indomobil Group</p>
     <p class="location">📍 Jawa Barat, Indonesia</p>
     <div class="hero-links">
       <a class="btn" href="#projects">See my work</a>
-      <a class="btn btn-outline" href="mailto:gabrielac1204@gmail.com">Contact me</a>
+      <a class="btn btn-outline" href="mailto:gabriel.alex.christie@gmail.com">Contact me</a>
     </div>
   </div>
 </section>
@@ -54,6 +56,16 @@
       <span class="pill">MySQL / SQLAlchemy</span>
       <span class="pill">Network &amp; IT Security</span>
       <span class="pill">C</span>
+      <span class="pill">Python</span>
+      <span class="pill">Transformers / Hugging Face</span>
+      <span class="pill">Vector Search / Embeddings</span>
+      <span class="pill">Cohere Rerank</span>
+      <span class="pill">Azure Speech</span>
+      <span class="pill">SIEM &amp; Threat Detection</span>
+      <span class="pill">Privileged Access Management</span>
+      <span class="pill">SQLAlchemy</span>
+      <span class="pill">Docker</span>
+      <span class="pill">Blender / 3D Modeling</span>
     </div>
   </div>
 </section>
@@ -64,30 +76,31 @@
     <div class="project-grid">
 
       <article class="card">
-        <h3>ELMA v3.0</h3>
-        <p class="card-sub">Agentic RAG Service Assistant — Indomobil / Nissan</p>
+        <h3>ELMA v2.5</h3>
+        <p class="card-sub">RAG Service Assistant — Indomobil / Nissan · Production</p>
         <p>
-          Fully agentic rebuild of Indomobil's automotive service-advisor assistant, deployed at
-          elma.indomobil.co.id. A classify → route → plan → execute → synthesize → verify pipeline
-          with auto-escalation across flash/basic/pro/deep tiers, hybrid BM25 + embedding retrieval
-          fused via RRF, and Cohere reranking over ~9,000 chunked technical manual documents.
+          Retrieval-augmented "Senior Automotive Technical Expert" chatbot answering questions on
+          repair manuals, part lists, labor rates, promos and work orders — deployed at
+          elma.indomobil.co.id. Hybrid retrieval over Redis (RediSearch + vector store) and BM25 via
+          LangChain's EnsembleRetriever, backed by Azure OpenAI, Ollama embeddings, and MySQL for
+          structured data.
         </p>
         <div class="tags">
-          <span>FastAPI</span><span>RAG</span><span>BM25 + RRF</span><span>Cohere Rerank</span>
+          <span>FastAPI + Flask</span><span>Azure OpenAI</span><span>Redis</span><span>LangChain</span><span>MySQL</span>
         </div>
       </article>
 
       <article class="card">
-        <h3>ELMA v2.5</h3>
-        <p class="card-sub">Production RAG Chatbot Backend — Indomobil / Nissan</p>
+        <h3>ELMA v3.0</h3>
+        <p class="card-sub">RAG Service Assistant — Indomobil / Nissan · Agentic rebuild</p>
         <p>
-          Retrieval-augmented "Senior Automotive Technical Expert" chatbot answering questions on
-          repair manuals, part lists, labor rates, promos and work orders. Hybrid retrieval over
-          Redis (RediSearch + vector store) and BM25 via LangChain's EnsembleRetriever, backed by
-          Azure OpenAI, Ollama embeddings, and MySQL for structured data.
+          Fully agentic rebuild of the same automotive service-advisor assistant. A classify → route
+          → plan → execute → synthesize → verify pipeline with auto-escalation across
+          flash/basic/pro/deep tiers, hybrid BM25 + embedding retrieval fused via RRF, and Cohere
+          reranking over ~9,000 chunked technical manual documents.
         </p>
         <div class="tags">
-          <span>FastAPI + Flask</span><span>Azure OpenAI</span><span>Redis</span><span>LangChain</span><span>MySQL</span>
+          <span>FastAPI</span><span>RAG</span><span>BM25 + RRF</span><span>Cohere Rerank</span>
         </div>
       </article>
 
@@ -198,7 +211,7 @@
 <footer id="contact" class="section">
   <div class="container">
     <h2>Contact</h2>
-    <p><a href="mailto:gabrielac1204@gmail.com">gabrielac1204@gmail.com</a></p>
+    <p><a href="mailto:gabriel.alex.christie@gmail.com">gabriel.alex.christie@gmail.com</a></p>
     <p><a href="https://www.linkedin.com/in/gabrielalexander-christie-b0307415a" target="_blank" rel="noopener">LinkedIn</a></p>
     <p class="copyright">&copy; <span id="year"></span> Gabriel Alexander Christie</p>
   </div>
