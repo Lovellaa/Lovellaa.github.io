@@ -21,7 +21,21 @@
   </div>
 </header>
 
-<section class="hero" style="background-image: url('assets/background.jpg');">
+<nav class="slide-dots" aria-label="Slide navigation">
+  <button class="slide-dot" data-slide-target="hero" aria-label="Go to Home slide"></button>
+  <button class="slide-dot" data-slide-target="about" aria-label="Go to About slide"></button>
+  <button class="slide-dot" data-slide-target="projects" aria-label="Go to Projects slide"></button>
+  <button class="slide-dot" data-slide-target="experience" aria-label="Go to Experience slide"></button>
+  <button class="slide-dot" data-slide-target="cv" aria-label="Go to CV slide"></button>
+  <button class="slide-dot" data-slide-target="contact" aria-label="Go to Contact slide"></button>
+</nav>
+
+<div class="slide-arrows">
+  <button id="slide-prev" aria-label="Previous slide">↑</button>
+  <button id="slide-next" aria-label="Next slide">↓</button>
+</div>
+
+<section id="hero" class="hero slide" style="background-image: url('assets/background.jpg');">
   <div class="hero-overlay"></div>
   <div class="container hero-content">
     <div class="hero-row">
@@ -40,7 +54,7 @@
   </div>
 </section>
 
-<section id="about" class="section">
+<section id="about" class="section slide">
   <div class="container">
     <div class="section-head reveal">
       <span class="section-num">01</span>
@@ -77,7 +91,7 @@
   </div>
 </section>
 
-<section id="projects" class="section alt">
+<section id="projects" class="section alt slide">
   <div class="container">
     <div class="section-head reveal">
       <span class="section-num">02</span>
@@ -138,7 +152,7 @@
   </div>
 </section>
 
-<section id="experience" class="section">
+<section id="experience" class="section slide">
   <div class="container">
     <div class="section-head reveal">
       <span class="section-num">03</span>
@@ -177,7 +191,7 @@
   </div>
 </section>
 
-<section id="cv" class="section alt">
+<section id="cv" class="section alt slide">
   <div class="container">
     <div class="section-head reveal">
       <span class="section-num">04</span>
@@ -216,7 +230,7 @@
   </div>
 </section>
 
-<footer id="contact" class="section">
+<footer id="contact" class="section slide">
   <div class="container">
     <h2>Contact</h2>
     <p><a href="mailto:gabriel.alex.christie@gmail.com">gabriel.alex.christie@gmail.com</a></p>
